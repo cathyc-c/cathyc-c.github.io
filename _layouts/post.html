@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="post-meta">
+    <span class="tag tag-{{ page.type }}">{{ page.type }}</span>
+    {% if page.project %}<span class="tag">{{ page.project }}</span>{% endif %}
+    {{ page.date | date: "%-d %B %Y" }}
+  </p>
+  <h1>{{ page.title }}</h1>
+  {{ content }}
+  <p><a href="{{ '/devlog.html' | relative_url }}">← all posts</a></p>
+</article>

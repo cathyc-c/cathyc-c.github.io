@@ -1,0 +1,17 @@
+---
+layout: default
+title: Devlog
+---
+<h1>Devlogs</h1>
+
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <span class="post-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+    <span class="tag tag-{{ post.type }}">{{ post.type }}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% else %}
+  <li>No posts yet.</li>
+  {% endfor %}
+</ul>

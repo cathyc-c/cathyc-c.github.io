@@ -1,32 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
- <head>
-  <title>
-   Notifier
-  </title>
-  <style type="text/css">
-   #mynetwork {
-        width: 100%;
-        height: 75vh;
-        border: 1px solid lightgray;
-      }
-  </style>
- </head>
- <body>
-  <h2>
-   Notifier
-  </h2>
-  <p>
-   Enter something.
-  </p>
-  <div style="margin-bottom: 15px; width: 100%;">
-   <form id="form" role="input">
+---
+layout: default
+title: Notifier
+---
+<style>
+  #mynetwork {
+    width: 100%;
+    height: 75vh;
+    border: 1px solid lightgray;
+  }
+</style>
+
+<h2>Notifier</h2>
+<p>Enter something.</p>
+<div style="margin-bottom: 15px; width: 100%;">
+  <form id="form" role="input">
     <input autofocus="" id="input" name="q" placeholder="Something..." type="input"/>
-    <button>
-     Enter
-    </button>
+    <button>Enter</button>
     <input id="valid" name="valid" type="hidden" value=""/>
-   </form>
-  </div>
- </body>
-</html>
+  </form>
+</div>

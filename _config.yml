@@ -1,0 +1,8 @@
+title: C's website
+url: https://cathyc-c.github.io
+permalink: /devlog/:year/:month/:title/
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

@@ -25,3 +25,23 @@ a { color: #fef08a;}
 }
 a svg { width: 28px; height: 28px; }
 a svg:hover {opacity: 0.7;}
+
+/* --- nav + devlog --- */
+.site-nav { position: absolute; top: 16px; display: flex; gap: 20px; }
+.post-list { list-style: none; padding: 0; text-align: left; }
+.post-list li { margin: 8px 0; }
+.post-date { color: #94a3b8; margin-right: 8px; }
+.tag {
+    font-size: 0.75em; 
+    border: 1px solid #475569; 
+    border-radius: 4px;
+    padding: 1px 6px; 
+    margin-right: 6px;
+}
+.tag-devlog { border-color: #000000; color: #ffbaf0; }
+.tag-retro { border-color: #000000; color: #d0a1ff; }
+.post { max-width: 680px; width: 100%; text-align: left; padding: 64px 16px; }
+.post p, .post li { font-family: 'Literata', serif; line-height: 1.6; }
+.post-meta { color: #94a3b8; }
+.post img { max-width: 100%; }
+.post pre { background: #1e293b; padding: 12px; overflow-x: auto; }
